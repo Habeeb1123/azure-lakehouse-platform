@@ -22,6 +22,8 @@ The platform includes:
 
 ## 2. System Architecture
 
+![Olist Azure Lakehouse Architecture](docs/architecture.png)
+
 The platform follows the Medallion Architecture.
 
 ```mermaid
