@@ -1,0 +1,113 @@
+{
+  "pipeline": "olist_gold_analytics",
+  "run_timestamp_utc": "2026-11-04T03:51:04.876408+00:00",
+  "table_count": 6,
+  "tables": [
+    {
+      "table": "fact_orders",
+      "row_count": 99441,
+      "column_count": 27,
+      "columns": [
+        "order_id",
+        "customer_id",
+        "order_status",
+        "order_purchase_timestamp",
+        "order_approved_at",
+        "order_delivered_carrier_date",
+        "order_delivered_customer_date",
+        "order_estimated_delivery_date",
+        "customer_unique_id",
+        "item_count",
+        "product_count",
+        "seller_count",
+        "item_value",
+        "freight_value",
+        "gross_order_value",
+        "payment_transaction_count",
+        "payment_method_count",
+        "payment_value",
+        "max_installments",
+        "review_count",
+        "average_review_score",
+        "order_purchase_date_key",
+        "approval_time_hours",
+        "delivery_time_days",
+        "delivery_variance_days",
+        "payment_difference",
+        "delivered_on_time"
+      ]
+    },
+    {
+      "table": "fact_order_items",
+      "row_count": 112650,
+      "column_count": 8,
+      "columns": [
+        "order_id",
+        "order_item_id",
+        "product_id",
+        "seller_id",
+        "shipping_limit_date",
+        "price",
+        "freight_value",
+        "line_total"
+      ]
+    },
+    {
+      "table": "dim_customers",
+      "row_count": 99441,
+      "column_count": 5,
+      "columns": [
+        "customer_id",
+        "customer_unique_id",
+        "customer_zip_code_prefix",
+        "customer_city",
+        "customer_state"
+      ]
+    },
+    {
+      "table": "dim_products",
+      "row_count": 32951,
+      "column_count": 10,
+      "columns": [
+        "product_id",
+        "product_category_name",
+        "product_name_length",
+        "product_description_length",
+        "product_photos_qty",
+        "product_weight_g",
+        "product_length_cm",
+        "product_height_cm",
+        "product_width_cm",
+        "product_category_name_en"
+      ]
+    },
+    {
+      "table": "dim_sellers",
+      "row_count": 3095,
+      "column_count": 4,
+      "columns": [
+        "seller_id",
+        "seller_zip_code_prefix",
+        "seller_city",
+        "seller_state"
+      ]
+    },
+    {
+      "table": "dim_date",
+      "row_count": 774,
+      "column_count": 10,
+      "columns": [
+        "date_key",
+        "date",
+        "year",
+        "quarter",
+        "month",
+        "month_name",
+        "day",
+        "day_of_week",
+        "day_name",
+        "is_weekend"
+      ]
+    }
+  ]
+}

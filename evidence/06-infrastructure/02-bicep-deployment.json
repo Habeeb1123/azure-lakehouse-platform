@@ -1,0 +1,209 @@
+{
+  "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/providers/Microsoft.Resources/deployments/main",
+  "location": "francecentral",
+  "name": "main",
+  "properties": {
+    "correlationId": "14ce0f66-2aba-4777-b049-34c86b8d9fb9",
+    "debugSetting": null,
+    "dependencies": [
+      {
+        "dependsOn": [
+          {
+            "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev",
+            "resourceName": "rg-olist-lakehouse-dev",
+            "resourceType": "Microsoft.Resources/resourceGroups"
+          }
+        ],
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Resources/deployments/deployOlistDataFactory",
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceName": "deployOlistDataFactory",
+        "resourceType": "Microsoft.Resources/deployments"
+      },
+      {
+        "dependsOn": [
+          {
+            "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Resources/deployments/deployOlistDataFactory",
+            "resourceGroup": "rg-olist-lakehouse-dev",
+            "resourceName": "deployOlistDataFactory",
+            "resourceType": "Microsoft.Resources/deployments"
+          },
+          {
+            "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev",
+            "resourceName": "rg-olist-lakehouse-dev",
+            "resourceType": "Microsoft.Resources/resourceGroups"
+          },
+          {
+            "apiVersion": "2025-04-01",
+            "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Resources/deployments/deployOlistDataFactory",
+            "resourceGroup": "rg-olist-lakehouse-dev",
+            "resourceName": "deployOlistDataFactory",
+            "resourceType": "Microsoft.Resources/deployments"
+          }
+        ],
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Resources/deployments/deployOlistStorage",
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceName": "deployOlistStorage",
+        "resourceType": "Microsoft.Resources/deployments"
+      }
+    ],
+    "diagnostics": null,
+    "duration": "PT28.5930606S",
+    "error": null,
+    "extensions": [],
+    "mode": "Incremental",
+    "onErrorDeployment": null,
+    "outputResources": [
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev",
+        "identifiers": null,
+        "resourceType": "Microsoft.Resources/resourceGroups"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.DataFactory/factories/adfolistgyugu6xvyllq4",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.DataFactory/factories"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stolistgyugu6xvyllq4",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.Storage/storageAccounts"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stolistgyugu6xvyllq4/blobServices/default",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.Storage/storageAccounts/blobServices"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stolistgyugu6xvyllq4/blobServices/default/containers/bronze",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.Storage/storageAccounts/blobServices/containers"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stolistgyugu6xvyllq4/blobServices/default/containers/gold",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.Storage/storageAccounts/blobServices/containers"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stolistgyugu6xvyllq4/blobServices/default/containers/silver",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.Storage/storageAccounts/blobServices/containers"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stolistgyugu6xvyllq4/providers/Microsoft.Authorization/roleAssignments/4a05a6b7-d29e-5ff5-bc01-fa484034dfb1",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.Authorization/roleAssignments"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stolistgyugu6xvyllq4/providers/Microsoft.Authorization/roleAssignments/e1cc8021-acce-52f3-b685-11c0639e2996",
+        "identifiers": null,
+        "resourceGroup": "rg-olist-lakehouse-dev",
+        "resourceType": "Microsoft.Authorization/roleAssignments"
+      }
+    ],
+    "outputs": {
+      "dataFactoryName": {
+        "type": "String",
+        "value": "adfolistgyugu6xvyllq4"
+      },
+      "dataFactoryPrincipalId": {
+        "type": "String",
+        "value": "17b08919-797f-4ea2-8969-00a49b96626d"
+      },
+      "resourceGroupName": {
+        "type": "String",
+        "value": "rg-olist-lakehouse-dev"
+      },
+      "storageAccountName": {
+        "type": "String",
+        "value": "stolistgyugu6xvyllq4"
+      }
+    },
+    "parameters": {
+      "location": {
+        "type": "String",
+        "value": "francecentral"
+      },
+      "resourceGroupName": {
+        "type": "String",
+        "value": "rg-olist-lakehouse-dev"
+      },
+      "uploaderPrincipalObjectId": {
+        "type": "String",
+        "value": "66dcf40d-f7e9-4ad0-8a46-b3c12971ca41"
+      }
+    },
+    "parametersLink": null,
+    "providers": [
+      {
+        "id": null,
+        "namespace": "Microsoft.Resources",
+        "providerAuthorizationConsentState": null,
+        "registrationPolicy": null,
+        "registrationState": null,
+        "resourceTypes": [
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "francecentral"
+            ],
+            "properties": null,
+            "resourceType": "resourceGroups",
+            "zoneMappings": null
+          },
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              null
+            ],
+            "properties": null,
+            "resourceType": "deployments",
+            "zoneMappings": null
+          }
+        ]
+      }
+    ],
+    "provisioningState": "Succeeded",
+    "templateHash": "18042854364184101970",
+    "templateLink": null,
+    "timestamp": "2026-09-24T06:17:53.458067+00:00",
+    "validatedResources": null,
+    "validationLevel": null
+  },
+  "tags": null,
+  "type": "Microsoft.Resources/deployments"
+}

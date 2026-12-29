@@ -57,3 +57,14 @@ dbt/.user.yml
 infrastructure/datafactory.json
 infrastructure/adf-pipeline.json
 infrastructure/adf-storage-link.json
+
+# Local database files
+*.duckdb
+*.duckdb.wal
+
+# Backup files
+*.bak
+dashboard/app_backup_*.py
+
+# Accidental temporary file
+/4)

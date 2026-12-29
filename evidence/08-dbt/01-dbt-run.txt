@@ -1,0 +1,30 @@
+09:06:24  Running with dbt=1.12.4
+09:06:25  Registered adapter: duckdb=1.11.0
+09:06:25  Found 9 models, 38 data tests, 500 macros
+09:06:25
+09:06:25  Concurrency: 4 threads (target='dev')
+09:06:25
+09:06:25  3 of 9 START sql view model main.stg_dim_products .............................. [RUN]
+09:06:25  2 of 9 START sql view model main.stg_dim_date .................................. [RUN]
+09:06:25  1 of 9 START sql view model main.stg_dim_customers ............................. [RUN]
+09:06:25  4 of 9 START sql view model main.stg_dim_sellers ............................... [RUN]
+09:06:26  3 of 9 OK created sql view model main.stg_dim_products ......................... [OK in 0.16s]
+09:06:26  1 of 9 OK created sql view model main.stg_dim_customers ........................ [OK in 0.15s]
+09:06:26  2 of 9 OK created sql view model main.stg_dim_date ............................. [OK in 0.16s]
+09:06:26  4 of 9 OK created sql view model main.stg_dim_sellers .......................... [OK in 0.11s]
+09:06:26  5 of 9 START sql view model main.stg_fact_order_items .......................... [RUN]
+09:06:26  6 of 9 START sql view model main.stg_fact_orders ............................... [RUN]
+09:06:26  5 of 9 OK created sql view model main.stg_fact_order_items ..................... [OK in 0.05s]
+09:06:26  6 of 9 OK created sql view model main.stg_fact_orders .......................... [OK in 0.05s]
+09:06:26  8 of 9 START sql table model main.mart_seller_performance ...................... [RUN]
+09:06:26  7 of 9 START sql table model main.mart_product_category_performance ............ [RUN]
+09:06:26  9 of 9 START sql table model main.mart_daily_sales ............................. [RUN]
+09:06:26  9 of 9 OK created sql table model main.mart_daily_sales ........................ [OK in 0.20s]
+09:06:26  8 of 9 OK created sql table model main.mart_seller_performance ................. [OK in 0.27s]
+09:06:26  7 of 9 OK created sql table model main.mart_product_category_performance ....... [OK in 0.27s]
+09:06:26
+09:06:26  Finished running 3 table models, 6 view models in 0 hours 0 minutes and 0.67 seconds (0.67s).
+09:06:26
+09:06:26  Completed successfully
+09:06:26
+09:06:26  Done. PASS=9 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=9

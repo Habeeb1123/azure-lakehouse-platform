@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.15, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\hamum\DataCareer\projects\azure-lakehouse-platform
+plugins: anyio-4.16.0
+collected 24 items
+
+tests\test_build_olist_gold.py .....                                     [ 20%]
+tests\test_gold_quality_checks.py .....                                  [ 41%]
+tests\test_ingest_olist.py .....                                         [ 62%]
+tests\test_transform_olist_silver.py ......                              [ 87%]
+tests\test_upload_to_adls.py ...                                         [100%]
+
+============================= 24 passed in 1.51s ==============================

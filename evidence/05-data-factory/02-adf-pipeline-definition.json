@@ -1,0 +1,84 @@
+{
+  "activities": [
+    {
+      "additionalProperties": null,
+      "dataset": {
+        "parameters": null,
+        "referenceName": "ds_olist_bronze_folder",
+        "type": "DatasetReference"
+      },
+      "dependsOn": null,
+      "description": null,
+      "fieldList": [
+        "childItems"
+      ],
+      "formatSettings": null,
+      "linkedServiceName": null,
+      "name": "Get_Bronze_Child_Items",
+      "onInactiveMarkAs": null,
+      "policy": {
+        "additionalProperties": null,
+        "retry": 1,
+        "retryIntervalInSeconds": 30,
+        "secureInput": false,
+        "secureOutput": false,
+        "timeout": "0.00:05:00"
+      },
+      "state": null,
+      "storeSettings": null,
+      "type": "GetMetadata",
+      "userProperties": null
+    },
+    {
+      "additionalProperties": null,
+      "dependsOn": [
+        {
+          "activity": "Get_Bronze_Child_Items",
+          "additionalProperties": null,
+          "dependencyConditions": [
+            "Succeeded"
+          ]
+        }
+      ],
+      "description": null,
+      "expression": {
+        "type": "Expression",
+        "value": "@and(contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_customers_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_geolocation_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_order_items_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_order_payments_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_order_reviews_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_orders_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_products_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'olist_sellers_dataset.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), 'product_category_name_translation.parquet'), contains(string(activity('Get_Bronze_Child_Items').output.childItems), '_ingestion_manifest.json'))"
+      },
+      "ifFalseActivities": [
+        {
+          "additionalProperties": null,
+          "dependsOn": null,
+          "description": null,
+          "errorCode": "BRONZE_REQUIRED_FILE_MISSING",
+          "message": "One or more required Olist Bronze files are missing.",
+          "name": "Fail_Required_Bronze_Files_Missing",
+          "onInactiveMarkAs": null,
+          "state": null,
+          "type": "Fail",
+          "userProperties": null
+        }
+      ],
+      "ifTrueActivities": [],
+      "name": "Validate_Required_Bronze_Files",
+      "onInactiveMarkAs": null,
+      "state": null,
+      "type": "IfCondition",
+      "userProperties": null
+    }
+  ],
+  "additionalProperties": null,
+  "annotations": null,
+  "concurrency": null,
+  "description": "Validates the presence of all nine expected Olist Parquet files and the ingestion manifest.",
+  "etag": "98068d48-0000-0e00-0000-6ae00f630000",
+  "folder": null,
+  "id": "/subscriptions/60fa900f-e113-476c-980d-315f3bccb747/resourceGroups/rg-olist-lakehouse-dev/providers/Microsoft.DataFactory/factories/adfolistgyugu6xvyllq4/pipelines/pl_olist_bronze_validation",
+  "name": "pl_olist_bronze_validation",
+  "parameters": null,
+  "policy": null,
+  "resourceGroup": "rg-olist-lakehouse-dev",
+  "runDimensions": null,
+  "type": "Microsoft.DataFactory/factories/pipelines",
+  "variables": null
+}

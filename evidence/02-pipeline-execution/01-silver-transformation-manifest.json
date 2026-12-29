@@ -1,0 +1,165 @@
+{
+  "pipeline": "olist_silver_transformation",
+  "run_timestamp_utc": "2026-11-04T03:51:02.668879+00:00",
+  "dataset_count": 9,
+  "datasets": [
+    {
+      "dataset": "olist_customers_dataset",
+      "rows_before": 99441,
+      "rows_after": 99441,
+      "duplicates_removed": 0,
+      "column_count": 5,
+      "columns": [
+        "customer_id",
+        "customer_unique_id",
+        "customer_zip_code_prefix",
+        "customer_city",
+        "customer_state"
+      ],
+      "null_counts": {}
+    },
+    {
+      "dataset": "olist_geolocation_dataset",
+      "rows_before": 1000163,
+      "rows_after": 738332,
+      "duplicates_removed": 261831,
+      "column_count": 5,
+      "columns": [
+        "geolocation_zip_code_prefix",
+        "geolocation_lat",
+        "geolocation_lng",
+        "geolocation_city",
+        "geolocation_state"
+      ],
+      "null_counts": {}
+    },
+    {
+      "dataset": "olist_order_items_dataset",
+      "rows_before": 112650,
+      "rows_after": 112650,
+      "duplicates_removed": 0,
+      "column_count": 7,
+      "columns": [
+        "order_id",
+        "order_item_id",
+        "product_id",
+        "seller_id",
+        "shipping_limit_date",
+        "price",
+        "freight_value"
+      ],
+      "null_counts": {}
+    },
+    {
+      "dataset": "olist_order_payments_dataset",
+      "rows_before": 103886,
+      "rows_after": 103886,
+      "duplicates_removed": 0,
+      "column_count": 5,
+      "columns": [
+        "order_id",
+        "payment_sequential",
+        "payment_type",
+        "payment_installments",
+        "payment_value"
+      ],
+      "null_counts": {}
+    },
+    {
+      "dataset": "olist_order_reviews_dataset",
+      "rows_before": 99224,
+      "rows_after": 99224,
+      "duplicates_removed": 0,
+      "column_count": 7,
+      "columns": [
+        "review_id",
+        "order_id",
+        "review_score",
+        "review_comment_title",
+        "review_comment_message",
+        "review_creation_date",
+        "review_answer_timestamp"
+      ],
+      "null_counts": {
+        "review_comment_title": 87656,
+        "review_comment_message": 58247
+      }
+    },
+    {
+      "dataset": "olist_orders_dataset",
+      "rows_before": 99441,
+      "rows_after": 99441,
+      "duplicates_removed": 0,
+      "column_count": 8,
+      "columns": [
+        "order_id",
+        "customer_id",
+        "order_status",
+        "order_purchase_timestamp",
+        "order_approved_at",
+        "order_delivered_carrier_date",
+        "order_delivered_customer_date",
+        "order_estimated_delivery_date"
+      ],
+      "null_counts": {
+        "order_approved_at": 160,
+        "order_delivered_carrier_date": 1783,
+        "order_delivered_customer_date": 2965
+      }
+    },
+    {
+      "dataset": "olist_products_dataset",
+      "rows_before": 32951,
+      "rows_after": 32951,
+      "duplicates_removed": 0,
+      "column_count": 9,
+      "columns": [
+        "product_id",
+        "product_category_name",
+        "product_name_length",
+        "product_description_length",
+        "product_photos_qty",
+        "product_weight_g",
+        "product_length_cm",
+        "product_height_cm",
+        "product_width_cm"
+      ],
+      "null_counts": {
+        "product_category_name": 610,
+        "product_name_length": 610,
+        "product_description_length": 610,
+        "product_photos_qty": 610,
+        "product_weight_g": 2,
+        "product_length_cm": 2,
+        "product_height_cm": 2,
+        "product_width_cm": 2
+      }
+    },
+    {
+      "dataset": "olist_sellers_dataset",
+      "rows_before": 3095,
+      "rows_after": 3095,
+      "duplicates_removed": 0,
+      "column_count": 4,
+      "columns": [
+        "seller_id",
+        "seller_zip_code_prefix",
+        "seller_city",
+        "seller_state"
+      ],
+      "null_counts": {}
+    },
+    {
+      "dataset": "product_category_name_translation",
+      "rows_before": 71,
+      "rows_after": 71,
+      "duplicates_removed": 0,
+      "column_count": 2,
+      "columns": [
+        "product_category_name",
+        "product_category_name_english"
+      ],
+      "null_counts": {}
+    }
+  ]
+}

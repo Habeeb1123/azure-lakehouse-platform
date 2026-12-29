@@ -1,0 +1,144 @@
+======================================================================
+OLIST BRONZE INGESTION PIPELINE
+======================================================================
+Reading olist_customers_dataset.csv...
+SUCCESS: olist_customers_dataset.csv -> olist_customers_dataset.parquet (99,441 rows)
+Reading olist_geolocation_dataset.csv...
+SUCCESS: olist_geolocation_dataset.csv -> olist_geolocation_dataset.parquet (1,000,163 rows)
+Reading olist_orders_dataset.csv...
+SUCCESS: olist_orders_dataset.csv -> olist_orders_dataset.parquet (99,441 rows)
+Reading olist_order_items_dataset.csv...
+SUCCESS: olist_order_items_dataset.csv -> olist_order_items_dataset.parquet (112,650 rows)
+Reading olist_order_payments_dataset.csv...
+SUCCESS: olist_order_payments_dataset.csv -> olist_order_payments_dataset.parquet (103,886 rows)
+Reading olist_order_reviews_dataset.csv...
+SUCCESS: olist_order_reviews_dataset.csv -> olist_order_reviews_dataset.parquet (99,224 rows)
+Reading olist_products_dataset.csv...
+SUCCESS: olist_products_dataset.csv -> olist_products_dataset.parquet (32,951 rows)
+Reading olist_sellers_dataset.csv...
+SUCCESS: olist_sellers_dataset.csv -> olist_sellers_dataset.parquet (3,095 rows)
+Reading product_category_name_translation.csv...
+SUCCESS: product_category_name_translation.csv -> product_category_name_translation.parquet (71 rows)
+======================================================================
+Datasets processed: 9
+Manifest: C:\Users\hamum\DataCareer\projects\azure-lakehouse-platform\data\bronze\olist\_ingestion_manifest.json
+BRONZE INGESTION COMPLETED SUCCESSFULLY
+======================================================================
+======================================================================
+OLIST SILVER TRANSFORMATION PIPELINE
+======================================================================
+Transforming olist_customers_dataset.parquet...
+SUCCESS: olist_customers_dataset.parquet -> olist_customers_dataset.parquet | 99,441 -> 99,441 rows | 0 duplicates removed
+Transforming olist_geolocation_dataset.parquet...
+SUCCESS: olist_geolocation_dataset.parquet -> olist_geolocation_dataset.parquet | 1,000,163 -> 738,332 rows | 261,831 duplicates removed
+Transforming olist_order_items_dataset.parquet...
+SUCCESS: olist_order_items_dataset.parquet -> olist_order_items_dataset.parquet | 112,650 -> 112,650 rows | 0 duplicates removed
+Transforming olist_order_payments_dataset.parquet...
+SUCCESS: olist_order_payments_dataset.parquet -> olist_order_payments_dataset.parquet | 103,886 -> 103,886 rows | 0 duplicates removed
+Transforming olist_order_reviews_dataset.parquet...
+SUCCESS: olist_order_reviews_dataset.parquet -> olist_order_reviews_dataset.parquet | 99,224 -> 99,224 rows | 0 duplicates removed
+Transforming olist_orders_dataset.parquet...
+SUCCESS: olist_orders_dataset.parquet -> olist_orders_dataset.parquet | 99,441 -> 99,441 rows | 0 duplicates removed
+Transforming olist_products_dataset.parquet...
+SUCCESS: olist_products_dataset.parquet -> olist_products_dataset.parquet | 32,951 -> 32,951 rows | 0 duplicates removed
+Transforming olist_sellers_dataset.parquet...
+SUCCESS: olist_sellers_dataset.parquet -> olist_sellers_dataset.parquet | 3,095 -> 3,095 rows | 0 duplicates removed
+Transforming product_category_name_translation.parquet...
+SUCCESS: product_category_name_translation.parquet -> product_category_name_translation.parquet | 71 -> 71 rows | 0 duplicates removed
+======================================================================
+Datasets processed: 9
+Manifest: C:\Users\hamum\DataCareer\projects\azure-lakehouse-platform\data\silver\olist\_transformation_manifest.json
+SILVER TRANSFORMATION COMPLETED SUCCESSFULLY
+======================================================================
+======================================================================
+OLIST GOLD ANALYTICS PIPELINE
+======================================================================
+SUCCESS: fact_orders.parquet (99,441 rows, 27 columns)
+SUCCESS: fact_order_items.parquet (112,650 rows, 8 columns)
+SUCCESS: dim_customers.parquet (99,441 rows, 5 columns)
+SUCCESS: dim_products.parquet (32,951 rows, 10 columns)
+SUCCESS: dim_sellers.parquet (3,095 rows, 4 columns)
+SUCCESS: dim_date.parquet (774 rows, 10 columns)
+======================================================================
+Gold tables built: 6
+Manifest: C:\Users\hamum\DataCareer\projects\azure-lakehouse-platform\data\gold\olist\_gold_manifest.json
+GOLD ANALYTICS PIPELINE COMPLETED SUCCESSFULLY
+======================================================================
+........................                                                 [100%]
+24 passed in 1.31s
+======================================================================
+OLIST ADLS GEN2 UPLOAD
+======================================================================
+Uploading bronze: _ingestion_manifest.json
+Uploading bronze: olist_customers_dataset.parquet
+Uploading bronze: olist_geolocation_dataset.parquet
+Uploading bronze: olist_order_items_dataset.parquet
+Uploading bronze: olist_order_payments_dataset.parquet
+Uploading bronze: olist_order_reviews_dataset.parquet
+Uploading bronze: olist_orders_dataset.parquet
+Uploading bronze: olist_products_dataset.parquet
+Uploading bronze: olist_sellers_dataset.parquet
+Uploading bronze: product_category_name_translation.parquet
+SUCCESS: bronze (10 files uploaded)
+Uploading silver: _transformation_manifest.json
+Uploading silver: olist_customers_dataset.parquet
+Uploading silver: olist_geolocation_dataset.parquet
+Uploading silver: olist_order_items_dataset.parquet
+Uploading silver: olist_order_payments_dataset.parquet
+Uploading silver: olist_order_reviews_dataset.parquet
+Uploading silver: olist_orders_dataset.parquet
+Uploading silver: olist_products_dataset.parquet
+Uploading silver: olist_sellers_dataset.parquet
+Uploading silver: product_category_name_translation.parquet
+SUCCESS: silver (10 files uploaded)
+Uploading gold: _gold_manifest.json
+Uploading gold: _gold_quality_report.json
+Uploading gold: dim_customers.parquet
+Uploading gold: dim_date.parquet
+Uploading gold: dim_products.parquet
+Uploading gold: dim_sellers.parquet
+Uploading gold: fact_order_items.parquet
+Uploading gold: fact_orders.parquet
+SUCCESS: gold (8 files uploaded)
+======================================================================
+Total files uploaded: 28
+ADLS GEN2 UPLOAD COMPLETED SUCCESSFULLY
+======================================================================
+======================================================================
+OLIST END-TO-END DATA PIPELINE
+======================================================================
+
+======================================================================
+STARTING: Bronze ingestion
+======================================================================
+
+COMPLETED: Bronze ingestion
+
+======================================================================
+STARTING: Silver transformation
+======================================================================
+
+COMPLETED: Silver transformation
+
+======================================================================
+STARTING: Gold analytical model
+======================================================================
+
+COMPLETED: Gold analytical model
+
+======================================================================
+STARTING: Automated test suite
+======================================================================
+
+COMPLETED: Automated test suite
+
+======================================================================
+STARTING: ADLS Gen2 upload
+======================================================================
+
+COMPLETED: ADLS Gen2 upload
+
+======================================================================
+PIPELINE COMPLETED SUCCESSFULLY
+Bronze -> Silver -> Gold -> Tests -> ADLS Gen2
+======================================================================

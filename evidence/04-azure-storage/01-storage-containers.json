@@ -1,0 +1,62 @@
+[
+  {
+    "deleted": null,
+    "deletedVersion": null,
+    "encryptionScope": {
+      "defaultEncryptionScope": "$account-encryption-key",
+      "preventEncryptionScopeOverride": false
+    },
+    "etag": "\"0x8DF1A038DF1CA97\"",
+    "hasImmutabilityPolicy": false,
+    "hasLegalHold": false,
+    "lastModified": "2026-09-24T06:17:47+00:00",
+    "lease": {
+      "duration": null,
+      "state": "available",
+      "status": "unlocked"
+    },
+    "metadata": null,
+    "name": "bronze",
+    "publicAccess": null
+  },
+  {
+    "deleted": null,
+    "deletedVersion": null,
+    "encryptionScope": {
+      "defaultEncryptionScope": "$account-encryption-key",
+      "preventEncryptionScopeOverride": false
+    },
+    "etag": "\"0x8DF1A038DF68040\"",
+    "hasImmutabilityPolicy": false,
+    "hasLegalHold": false,
+    "lastModified": "2026-09-24T06:17:47+00:00",
+    "lease": {
+      "duration": null,
+      "state": "available",
+      "status": "unlocked"
+    },
+    "metadata": null,
+    "name": "gold",
+    "publicAccess": null
+  },
+  {
+    "deleted": null,
+    "deletedVersion": null,
+    "encryptionScope": {
+      "defaultEncryptionScope": "$account-encryption-key",
+      "preventEncryptionScopeOverride": false
+    },
+    "etag": "\"0x8DF1A038DF486AB\"",
+    "hasImmutabilityPolicy": false,
+    "hasLegalHold": false,
+    "lastModified": "2026-09-24T06:17:47+00:00",
+    "lease": {
+      "duration": null,
+      "state": "available",
+      "status": "unlocked"
+    },
+    "metadata": null,
+    "name": "silver",
+    "publicAccess": null
+  }
+]

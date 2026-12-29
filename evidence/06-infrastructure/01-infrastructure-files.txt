@@ -1,0 +1,21 @@
+ Volume in drive C has no label.
+ Volume Serial Number is 04ED-6034
+
+ Directory of C:\Users\hamum\DataCareer\projects\azure-lakehouse-platform\infrastructure
+
+10/26/2026  06:12 AM    <DIR>          .
+11/04/2026  04:20 AM    <DIR>          ..
+10/27/2026  02:38 AM             3,471 adf-pipeline.bicep
+10/27/2026  02:38 AM             4,356 adf-pipeline.json
+10/26/2026  04:34 AM               571 adf-storage-link.bicep
+10/26/2026  06:12 AM             1,023 adf-storage-link.json
+09/24/2026  06:08 AM               542 datafactory.bicep
+09/24/2026  06:08 AM             1,345 datafactory.json
+10/24/2026  12:14 PM             1,683 main.bicep
+10/26/2026  04:37 AM            15,050 main.json
+09/24/2026  06:12 AM             2,497 storage.bicep
+               9 File(s)         30,538 bytes
+
+     Total Files Listed:
+               9 File(s)         30,538 bytes
+               2 Dir(s)  382,800,977,920 bytes free

@@ -1,0 +1,30 @@
+{
+  "annotations": [],
+  "debugRunId": null,
+  "durationInMs": 23975,
+  "id": "/SUBSCRIPTIONS/60FA900F-E113-476C-980D-315F3BCCB747/RESOURCEGROUPS/RG-OLIST-LAKEHOUSE-DEV/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/ADFOLISTGYUGU6XVYLLQ4/pipelineruns/1ca143af-d803-11f1-9d52-00155d4542ae",
+  "invokedBy": {
+    "id": "9a9a95001a6144f3989a46d110a76d5d",
+    "invokedByType": "Manual",
+    "name": "Manual",
+    "pipelineName": null,
+    "pipelineRunId": null
+  },
+  "isLatest": true,
+  "lastUpdated": "2026-11-04T03:52:35.512603+00:00",
+  "message": "",
+  "parameters": {},
+  "pipelineName": "pl_olist_bronze_validation",
+  "pipelineReturnValue": {},
+  "resourceGroup": "RG-OLIST-LAKEHOUSE-DEV",
+  "runDimension": {
+    "windowEndTime": null,
+    "windowStartTime": null
+  },
+  "runDimensions": null,
+  "runEnd": "2026-11-04T03:52:35.512187+00:00",
+  "runGroupId": "1ca143af-d803-11f1-9d52-00155d4542ae",
+  "runId": "1ca143af-d803-11f1-9d52-00155d4542ae",
+  "runStart": "2026-11-04T03:52:11.536621+00:00",
+  "status": "Succeeded"
+}

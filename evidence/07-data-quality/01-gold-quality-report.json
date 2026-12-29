@@ -1,0 +1,498 @@
+{
+  "pipeline": "olist_gold_quality_checks",
+  "run_timestamp_utc": "2026-11-04T03:27:37.641018+00:00",
+  "summary": {
+    "total_checks": 49,
+    "passed": 49,
+    "failed": 0,
+    "overall_status": "PASS"
+  },
+  "checks": [
+    {
+      "check": "required_columns",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "missing_columns": [],
+        "required_column_count": 7
+      }
+    },
+    {
+      "check": "required_columns",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "missing_columns": [],
+        "required_column_count": 7
+      }
+    },
+    {
+      "check": "required_columns",
+      "table": "dim_customers",
+      "status": "PASS",
+      "details": {
+        "missing_columns": [],
+        "required_column_count": 2
+      }
+    },
+    {
+      "check": "required_columns",
+      "table": "dim_products",
+      "status": "PASS",
+      "details": {
+        "missing_columns": [],
+        "required_column_count": 1
+      }
+    },
+    {
+      "check": "required_columns",
+      "table": "dim_sellers",
+      "status": "PASS",
+      "details": {
+        "missing_columns": [],
+        "required_column_count": 1
+      }
+    },
+    {
+      "check": "required_columns",
+      "table": "dim_date",
+      "status": "PASS",
+      "details": {
+        "missing_columns": [],
+        "required_column_count": 2
+      }
+    },
+    {
+      "check": "primary_key_integrity",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "key_columns": [
+          "order_id"
+        ],
+        "null_key_rows": 0,
+        "duplicate_key_rows": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "primary_key_integrity",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "key_columns": [
+          "order_id",
+          "order_item_id"
+        ],
+        "null_key_rows": 0,
+        "duplicate_key_rows": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "primary_key_integrity",
+      "table": "dim_customers",
+      "status": "PASS",
+      "details": {
+        "key_columns": [
+          "customer_id"
+        ],
+        "null_key_rows": 0,
+        "duplicate_key_rows": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "primary_key_integrity",
+      "table": "dim_products",
+      "status": "PASS",
+      "details": {
+        "key_columns": [
+          "product_id"
+        ],
+        "null_key_rows": 0,
+        "duplicate_key_rows": 0,
+        "row_count": 32951
+      }
+    },
+    {
+      "check": "primary_key_integrity",
+      "table": "dim_sellers",
+      "status": "PASS",
+      "details": {
+        "key_columns": [
+          "seller_id"
+        ],
+        "null_key_rows": 0,
+        "duplicate_key_rows": 0,
+        "row_count": 3095
+      }
+    },
+    {
+      "check": "primary_key_integrity",
+      "table": "dim_date",
+      "status": "PASS",
+      "details": {
+        "key_columns": [
+          "date_key"
+        ],
+        "null_key_rows": 0,
+        "duplicate_key_rows": 0,
+        "row_count": 774
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "order_id",
+        "null_count": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "customer_id",
+        "null_count": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "order_purchase_timestamp",
+        "null_count": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "order_purchase_date_key",
+        "null_count": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "order_id",
+        "null_count": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "order_item_id",
+        "null_count": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "product_id",
+        "null_count": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "seller_id",
+        "null_count": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "price",
+        "null_count": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "freight_value",
+        "null_count": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "line_total",
+        "null_count": 0,
+        "row_count": 112650
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "dim_customers",
+      "status": "PASS",
+      "details": {
+        "column": "customer_id",
+        "null_count": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "dim_customers",
+      "status": "PASS",
+      "details": {
+        "column": "customer_unique_id",
+        "null_count": 0,
+        "row_count": 99441
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "dim_products",
+      "status": "PASS",
+      "details": {
+        "column": "product_id",
+        "null_count": 0,
+        "row_count": 32951
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "dim_sellers",
+      "status": "PASS",
+      "details": {
+        "column": "seller_id",
+        "null_count": 0,
+        "row_count": 3095
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "dim_date",
+      "status": "PASS",
+      "details": {
+        "column": "date_key",
+        "null_count": 0,
+        "row_count": 774
+      }
+    },
+    {
+      "check": "not_null",
+      "table": "dim_date",
+      "status": "PASS",
+      "details": {
+        "column": "date",
+        "null_count": 0,
+        "row_count": 774
+      }
+    },
+    {
+      "check": "referential_integrity",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "relationship": "fact_orders.customer_id -> dim_customers.customer_id",
+        "unmatched_rows": 0,
+        "checked_rows": 99441
+      }
+    },
+    {
+      "check": "referential_integrity",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "relationship": "fact_orders.order_purchase_date_key -> dim_date.date_key",
+        "unmatched_rows": 0,
+        "checked_rows": 99441
+      }
+    },
+    {
+      "check": "referential_integrity",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "relationship": "fact_order_items.order_id -> fact_orders.order_id",
+        "unmatched_rows": 0,
+        "checked_rows": 112650
+      }
+    },
+    {
+      "check": "referential_integrity",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "relationship": "fact_order_items.product_id -> dim_products.product_id",
+        "unmatched_rows": 0,
+        "checked_rows": 112650
+      }
+    },
+    {
+      "check": "referential_integrity",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "relationship": "fact_order_items.seller_id -> dim_sellers.seller_id",
+        "unmatched_rows": 0,
+        "checked_rows": 112650
+      }
+    },
+    {
+      "check": "non_negative_values",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "price",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_values",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "freight_value",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_values",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "column": "line_total",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "line_total_calculation",
+      "table": "fact_order_items",
+      "status": "PASS",
+      "details": {
+        "mismatched_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_counts",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "item_count",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_counts",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "product_count",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_counts",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "seller_count",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_counts",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "payment_transaction_count",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_counts",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "payment_method_count",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_counts",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "review_count",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_values",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "item_value",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_values",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "freight_value",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_values",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "gross_order_value",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "non_negative_values",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "column": "payment_value",
+        "invalid_rows": 0
+      }
+    },
+    {
+      "check": "purchase_date_key_consistency",
+      "table": "fact_orders",
+      "status": "PASS",
+      "details": {
+        "mismatched_rows": 0
+      }
+    }
+  ]
+}
